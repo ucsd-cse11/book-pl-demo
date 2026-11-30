@@ -1,0 +1,17 @@
+<pl-question-panel>
+  <p>
+    Read the <strong>Introduction</strong> section of the demo book. Open it
+    with the button below; it has to be opened from here so that your reading
+    gets recorded against this question.
+  </p>
+  <p>
+    Work through the steps; the count below updates as you go. Come back to
+    this tab and click <strong>Save</strong> when you are done.
+  </p>
+</pl-question-panel>
+
+<!-- Point src at wherever the book is served. http://localhost:8000 is the
+     README's local setup (python3 -m http.server in book/). -->
+<pl-book-page
+  src="http://localhost:8000/intro/step1.html"
+  label="Open the Introduction"></pl-book-page>

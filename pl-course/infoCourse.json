@@ -1,0 +1,11 @@
+{
+  "uuid": "9e4dcb14-cd41-45ee-928d-708c2c46318b",
+  "name": "BOOK-DEMO",
+  "title": "Book reading progress demo",
+  "topics": [
+    { "name": "Reading", "color": "blue1", "description": "Book readings" }
+  ],
+  "assessmentSets": [
+    { "abbreviation": "R", "name": "Reading", "heading": "Readings", "color": "blue1" }
+  ]
+}

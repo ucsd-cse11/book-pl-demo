@@ -1,0 +1,7 @@
+{
+  "controller": "pl-book-page.py",
+  "dependencies": {
+    "elementScripts": ["pl-book-page.js"],
+    "elementStyles": ["pl-book-page.css"]
+  }
+}

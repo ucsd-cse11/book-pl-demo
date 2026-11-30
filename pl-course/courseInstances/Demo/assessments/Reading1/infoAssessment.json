@@ -1,0 +1,15 @@
+{
+  "uuid": "f7d79b21-f95e-44b7-891b-160d372ab9d4",
+  "type": "Homework",
+  "title": "Reading 1: Introduction",
+  "set": "Reading",
+  "number": "1",
+  "text": "Open the section from its question so that your progress is recorded; the score is the share of the section's steps you worked through.",
+  "zones": [
+    {
+      "questions": [
+        { "id": "reading-intro", "points": 1 }
+      ]
+    }
+  ]
+}

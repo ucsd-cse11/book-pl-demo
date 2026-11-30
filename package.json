@@ -1,0 +1,7 @@
+{
+  "name": "book-pl-demo",
+  "private": true,
+  "description": "End-to-end test for the book <-> PrairieLearn reading demo",
+  "scripts": { "test": "node tests/e2e.js" },
+  "devDependencies": { "playwright": "^1.49.0" }
+}

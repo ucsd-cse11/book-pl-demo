@@ -1,0 +1,17 @@
+{{#question}}
+<div id="book-page-{{uuid}}" class="pl-book-page" data-options="{{options_json}}">
+  <input type="hidden" name="{{name}}" value="{{stored}}">
+  <button type="button" class="btn btn-primary open"{{^editable}} disabled{{/editable}}>{{label}}</button>
+  <span class="status">{{#entry}}Steps read: {{done}}/{{total}}{{/entry}}{{^entry}}Nothing recorded yet{{/entry}}</span>
+  {{^editable}}
+  <div class="small mt-1">This reading is closed for credit, but the chapter is still open to read: <a href="{{src}}" target="_blank" rel="noopener">{{src}}</a></div>
+  {{/editable}}
+  {{#format_error}}<div class="text-danger small mt-1">{{format_error}}</div>{{/format_error}}
+</div>
+{{/question}}
+{{#submission}}
+<div class="pl-book-page-submission">
+  {{#entry}}Steps read: {{done}}/{{total}} (as of {{at}}){{/entry}}
+  {{^entry}}No progress was received for this chapter.{{/entry}}
+</div>
+{{/submission}}

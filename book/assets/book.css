@@ -1,0 +1,13 @@
+:root { --bg: #fff; --fg: #1d1d1f; --muted: #6b6b70; --accent: #2a5db0; --wrong: #b00020; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #17171a; --fg: #ececef; --muted: #a0a0a8; --accent: #8ab4f8; --wrong: #ff6b7f; }
+}
+body { background: var(--bg); color: var(--fg); font: 17px/1.55 system-ui, sans-serif; margin: 0; }
+header { display: flex; gap: 1rem; align-items: baseline; padding: .75rem 1rem; border-bottom: 1px solid #8884; }
+header a { color: inherit; text-decoration: none; font-weight: 600; }
+header .report-status { margin-left: auto; font-size: .85rem; color: var(--muted); }
+header .report-status.lost { color: var(--wrong); }
+main { max-width: 40rem; margin: 0 auto; padding: 1rem; }
+nav.steps { display: flex; justify-content: space-between; margin-top: 2rem; }
+nav.steps a { color: var(--accent); }
+button.mark-read { font: inherit; padding: .4rem .9rem; }
