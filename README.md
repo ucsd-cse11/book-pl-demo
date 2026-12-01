@@ -114,3 +114,7 @@ npm install && npx playwright install chromium && npm test
   `section="…"`.
 - Each reading is its own assessment, worth whatever points you like. The
   element's score is the fraction of steps read.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
