@@ -10,6 +10,13 @@ is no LTI, no server, no API key, and no shared login. The two pages talk to
 each other in the student's browser with
 [`window.postMessage`](https://developer.mozilla.org/en-US/docs/Web/API/Window/postMessage).
 
+**See it with the real book, no install needed:** the
+[Progress Tracking Demo](https://ucsd-cse11.github.io/book/fa26/assets/report-demo.html)
+plays PrairieLearn's part. Open any chapter of the
+[CSE 11 book](https://ucsd-cse11.github.io/book/fa26/) from it, work through
+a step or two, and watch the reports arrive. Use a regular browser window; see
+the note under "Run it locally".
+
 ```
 book/          a static "book": one section ("intro") with three steps
   assets/report.js   posts the section's progress to the PL window that opened it
